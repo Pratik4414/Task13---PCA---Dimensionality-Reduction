@@ -24,3 +24,9 @@ Sklearn Digits Dataset (8x8 handwritten digit images)
 - pca_digits.py → Source code
 - explained_variance.png → Variance plot
 - pca_2d_scatter.png → PCA visualization
+
+## How to Run
+```bash
+python task13_pca_dimensionality_reduction_.py
+```
+*(No printed accuracy outputs are committed since the repository stores the Python script and generated plots only; run locally to print before/after PCA accuracy. Completed as part of the Elevate Labs AI & ML Internship.)*
